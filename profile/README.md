@@ -1,8 +1,20 @@
+![Chainzano — AI infrastructure](https://raw.githubusercontent.com/Chainzano/.github/main/docs/brand/cover.png)
+
+[Website](https://chainzano.com) · [Hardware](https://chainzano.com/hardware) · [Product guide](https://github.com/Chainzano/.github/wiki/Find-a-Chainzano-product) · [Contact](mailto:inbox@chainzano.com)
+
 # Chainzano
 
-We develop software and integrate hardware for AI and high-performance computing (HPC). Our software helps teams allocate GPUs, train and deploy models, and identify risks across their systems.
+We develop software and integrate hardware for AI and high-performance computing. Our teams design GPU clusters, storage and networks to fit each site’s power and cooling limits. We test the system with the workloads it will run.
 
-Our [hardware team](https://chainzano.com/hardware) designs, supplies, and installs GPU clusters, storage, and networks. We match the equipment to each site's power and cooling limits, integrate the software, and test the complete system with the customer's workloads.
+## Open-source NAIM projects
+
+NAIM manages training and inference across compute nodes. The three projects share a controller API and use the GNU LGPL v3 license.
+
+| Start here | Use it to | Guides |
+| --- | --- | --- |
+| **[NAIM Core](https://github.com/Chainzano/naim-node)** | Build the C++ SDK and choose a deployment configuration. | [Build the SDK](https://github.com/Chainzano/naim-node/wiki/Build-the-Linux-SDK) |
+| **[NAIM CLI](https://github.com/Chainzano/naim-cli)** | Run the controller, connect nodes and inspect API operations. | [Explore commands](https://github.com/Chainzano/naim-cli/wiki/Find-a-controller-operation) |
+| **[NAIM Web UI](https://github.com/Chainzano/naim-web-ui)** | Manage models and workloads from a browser. | [Connect the UI](https://github.com/Chainzano/naim-web-ui/wiki/Run-with-a-controller) |
 
 ## AI and high-performance computing
 
