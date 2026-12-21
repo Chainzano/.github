@@ -12,7 +12,7 @@ NAIM manages training and inference across compute nodes. The three projects sha
 
 | Start here | Use it to | Guides |
 | --- | --- | --- |
-| **[NAIM Core](https://github.com/Chainzano/naim-node)** | Build the C++ SDK and choose a deployment configuration. | [Build the SDK](https://github.com/Chainzano/naim-node/wiki/Build-the-Linux-SDK) |
+| **[NAIM Core](https://github.com/Chainzano/naim-core)** | Build the C++ SDK and choose a deployment configuration. | [Build the SDK](https://github.com/Chainzano/naim-core/wiki/Build-the-Linux-SDK) |
 | **[NAIM CLI](https://github.com/Chainzano/naim-cli)** | Run the controller, connect nodes and inspect API operations. | [Explore commands](https://github.com/Chainzano/naim-cli/wiki/Find-a-controller-operation) |
 | **[NAIM Web UI](https://github.com/Chainzano/naim-web-ui)** | Manage models and workloads from a browser. | [Connect the UI](https://github.com/Chainzano/naim-web-ui/wiki/Run-with-a-controller) |
 
